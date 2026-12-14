@@ -45,7 +45,7 @@ plantvillage-leafguard-dashboard/
 │   ├── feature_names.json
 │   └── calibration_summary.json
 └── notebooks/
-    └── pcd_uas_kelompok_10.ipynb
+    └── plantvillage_DenseNet121 dengan Fusi Fitur Warna dan Tekstur.ipynb
 ```
 
 ## Run Streamlit App
