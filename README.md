@@ -88,4 +88,4 @@ Dataset tidak disertakan di repository ini. Silakan unduh dari sumber aslinya da
 
 - Gita Prangesti
 - Cinta Wardana
-- Thalia Dwi Puspita
+- Thalia Dwi Puspita Ayu
